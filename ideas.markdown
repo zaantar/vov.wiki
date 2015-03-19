@@ -1,4 +1,4 @@
-TODOs and ideas that need further investigation.
+TODOs and ideas that need further investigation. After processing, create issues for each one of them and delete this page.
 
 - Add Riccardo's checkout tool
     - create docs for it (perhaps Riccardo can help)
