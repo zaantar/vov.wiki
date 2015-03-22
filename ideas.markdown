@@ -9,6 +9,5 @@ TODOs and ideas that need further investigation. After processing, create issues
 - shortcuts to update everything from trunk
 - bash aliases
     - wp cli: activate all toolset plugins and theme
-    - the usual linux hacks
 - proper documentation
 - script to generate Customfile that will turn the VVV into 32bit
