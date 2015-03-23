@@ -2,7 +2,7 @@
 
 This is a fork of Varying Vagrants Vagrant with improvements for OTGS, especially for the purposes of Toolset development. It's a free-time project but I hope it will be beneficial to others. 
 
-If you don't know [Varying Vagrant Vagrants](https://github.com/Varying-Vagrant-Vagrants/VVV), you really should get familiar with it before you continue.
+If you don't know [Varying Vagrant Vagrants](https://github.com/Varying-Vagrant-Vagrants/VVV), you really should get familiar with it before you continue. Here is a nice [Getting Started guide](http://webdevstudios.com/2015/01/14/getting-started-vagrant-vvv-local-development/).
 
 This project is under development, not ready to be used yet. For now you can look at [list of ideas](ideas) to see what you can expect. Also, currently only Linux is supported, but that will hopefully change as I gain more experience.
 
