@@ -10,4 +10,3 @@ TODOs and ideas that need further investigation. After processing, create issues
 - bash aliases
     - wp cli: activate all toolset plugins and theme
 - proper documentation
-- script to generate Customfile that will turn the VVV into 32bit
