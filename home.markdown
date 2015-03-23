@@ -6,6 +6,6 @@ For now you can look at [list of ideas](ideas) to see what you can expect.
 
 ## Features
 
-These features have been added on top of what VVV offers.
+These features have been added on top of what VVV offers:
 
-- [init.sh](init-sh) - An initialization script that can modify Vagrant configuration before first run.
+- *32bit architecture support.* Now you can (again) run VVV even on a computer with 32bit architecture. All you need to do is run an [init script](init-sh) before you run `vagrant up` for the first time.
