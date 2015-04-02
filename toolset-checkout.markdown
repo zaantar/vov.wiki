@@ -2,7 +2,7 @@ These are notes about the [toolset checkout tool](https://bitbucket.org/riccardo
 
 Usage:
 
-In the Vagrant box, go to the builder directory {{/vagrant/externals/riccardos-builder/}} and run: 
+In the Vagrant box, go to the builder directory `/vagrant/externals/riccardos-builder/` and run: 
 
     grunt --path=/path/to/wordpress
 
