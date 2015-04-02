@@ -4,7 +4,7 @@ This is a helper script that can control various custom features. Basic usage is
 
     ./otgs.sh <action> [<action-specific-arguments>]
     
-Available actions are described below.
+Available actions are `init` and `site`, described below.
 
 ## init
 
@@ -12,7 +12,7 @@ This will modify Vagrant configuration before first run. Currently it only allow
 
 All you need to do is to open a terminal, go into profile directory and run `./otgs.sh`. Then you will be prompted for all the information necessary and after a confirmation the configuration will be saved.
 
-### OTGSfile
+*Note: OTGSfile*
 
 Custom configuration is stored in an OTGSfile, which is processed in the same way as [Customfile](https://github.com/Varying-Vagrant-Vagrants/VVV/wiki/Customising-your-Vagrant%27s-attributes-and-parameters). You should not edit it because it may get overwritten if you run the script again. Use Customfile instead, if you need to.
 
