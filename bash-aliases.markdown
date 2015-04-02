@@ -24,7 +24,7 @@ If you prefer to work with command line, you might appreciate a collection of [b
 
 ## Toolset stuff
 
-Those commands must be run within a scope of a WordPress install. They depend almost entirely on wp-cli, so wherever that works, they work too. That means any subdirectory under WordPress root directory or under directory within a wp-cli.yml file.
+Those commands must be run within a scope of a WordPress install. They depend almost entirely on wp-cli, so wherever that works, they work too. That means any subdirectory under WordPress root directory or under directory with a `wp-cli.yml` file.
 
 - `toolset_activate` - tries to activate all toolset plugins (Types, Views, CRED, Layouts, Access). 
 - `views_embedded` - disables Views, moves it's `embedded` subdirectory into plugins dir and renames it to `embedded-views`. Then it activates it as a plugin. Note that this needs Views to be in standard directory (`wp-content/plugins/wp-views`) and that it can do very weird things to your IDE.
