@@ -30,7 +30,7 @@ To be determined.
 
 I will be grateful for any ideas, feature requests, suggestions or criticism. Please use gitlab's issue tracker for those. If you are more experienced with Vagrant or specifically VVV and you're making some customizations, consider sharing details about it, so others can profit too.
 
-If you want to get involved more, which will be also highly appreciated, just [ping me](jan.s@icanlocalize.com).
+If you want to get involved more, which will be also highly appreciated, just [ping me](mailto:jan.s@icanlocalize.com).
 
 ## Getting started
 
