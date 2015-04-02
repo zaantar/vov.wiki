@@ -1,6 +1,8 @@
 These are notes about the [toolset checkout tool](https://bitbucket.org/riccardos/builder/overview) created by Riccardo. They will get organized over time.
 
-Usage: 
+Usage:
+
+In the Vagrant box, go to the builder directory {{/vagrant/externals/riccardos-builder/}} and run: 
 
     grunt --path=/path/to/wordpress
 

@@ -10,4 +10,22 @@ This project is under development, not ready to be used yet. For now you can loo
 
 These features have been added on top of what VVV offers:
 
-- **32bit architecture support.** Now you can (again) run VVV even on a computer with 32bit architecture. All you need to do is run an [init script](init-sh) before you run `vagrant up` for the first time.
+- **32bit architecture support.** Now you can (again) run VVV even on a computer with 32bit architecture. All you need to do is run an [init script](otgs-sh) before you run `vagrant up` for the first time.
+- A set of [various WordPress sites](site-list) with different versions.
+- Easy creating and deleting of WordPress sites.
+- [Set of pre-installed plugins](default-plugins) from WordPress plugin repository. Easily customizable.
+
+## Requirements
+
+To be determined.
+
+- linux?
+- bash
+- VVV's requirements
+- at least 1GB free RAM
+
+## Development
+
+I will be grateful for any ideas, feature requests, suggestions or criticism. Please use gitlab's issue tracker for those. If you are more experienced with Vagrant or specifically VVV and you're making some customizations, consider sharing details about it, so others can profit too.
+
+If you want to get involved more, which will be also highly appreciated, just [ping me](jan.s@icanlocalize.com).
