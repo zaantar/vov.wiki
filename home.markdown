@@ -40,6 +40,7 @@ If you want to get involved more, which will be also highly appreciated, just [p
 2. Prepare the vagrant profile with our initialization wizard.
     
     `cd vvv-for-otgs`
+    
     `./otgs.sh init`
 3. Run the [first vagrant up]() and enjoy a coffee or three while waiting for it to finish. Note that you may get prompted for user password shortly after this process start (at some point between the first and the second cup).
     
