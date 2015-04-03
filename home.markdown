@@ -10,7 +10,7 @@ This project is under development, not ready to be used yet. For now you can loo
 
 These features have been added on top of what VVV offers:
 
-- **32bit architecture support.** Now you can (again) run VVV even on a computer with 32bit architecture. All you need to do is run an [init script](otgs-sh) before you run `vagrant up` for the first time.
+- 32bit architecture support. Now you can (again) run VVV even on a computer with 32bit architecture. All you need to do is run an [init script](otgs-sh) before you run `vagrant up` for the first time.
 - A set of [various WordPress sites](site-list) with different versions.
 - Easy creating and deleting of WordPress sites.
 - [Set of pre-installed plugins](default-plugins) from WordPress plugin repository. Easily customizable.
