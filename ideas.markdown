@@ -1,10 +1,8 @@
-TODOs and ideas that need further investigation. After processing, create issues for each one of them and delete this page.
+TODOs and ideas that need further investigation. After processing, I will create issues for each one of them and delete this page.
 
-- Add Riccardo's checkout tool
-    - create docs for it (perhaps Riccardo can help)
 - Checkout (clone) WPML, too
 - Also integrate boxes for older PHP versions from https://github.com/tierra/wp-vagrant
-    - add proper provisioning
+    - add proper provisioning there
 - shortcut shell scripts for commands that need to be run inside vagrant box
 - shortcuts to update everything from trunk
 - bash aliases
