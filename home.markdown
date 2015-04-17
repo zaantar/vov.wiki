@@ -31,7 +31,7 @@ Not sure exactly, this will be determined in the future. It should without any d
 
 ## Development
 
-I will be grateful for any ideas, feature requests, suggestions or criticism. Please use [gitlab's issue tracker](https://git.onthegosystems.com/jan/vvv-for-otgs/issues) for those. If you are more experienced with Vagrant or specifically VVV and you're making some customizations, consider sharing details about it, so others can profit too. I am also looking for relevant sample content that can be shipped with the box, like for example [Dario's testing CRED forms]()
+I will be grateful for any ideas, feature requests, suggestions or criticism. Please use [gitlab's issue tracker](https://git.onthegosystems.com/jan/vvv-for-otgs/issues) for those. If you are more experienced with Vagrant or specifically VVV and you're making some customizations, consider sharing details about it, so others can profit too. I am also looking for relevant sample content that can be shipped with the box, like for example [Dario's testing CRED forms](https://onthegosystems.myjetbrains.com/youtrack/issue/cred-6)
 
 If you want to get involved more, which will be also highly appreciated, just [ping me](mailto:jan.s@icanlocalize.com).
 
@@ -41,10 +41,10 @@ Once you have the requirements fulfilled,
 
 1. Open a terminal and clone this repository to some directory in your computer.
     
-    `git clone git@git.onthegosystems.com:jan/vvv-for-otgs.git vvv-for-otgs`
+    `git clone git@git.onthegosystems.com:jan/vvv-for-otgs.git vov`
 2. Prepare the vagrant profile with our initialization wizard.
     
-    `cd vvv-for-otgs`
+    `cd vov`
     
     `./vov init`
 3. Run the [first vagrant up](https://github.com/Varying-Vagrant-Vagrants/VVV#the-first-vagrant-up) and enjoy a coffee or seven while waiting for it to finish. Note that you may get prompted for user password shortly after this process start (at some point between the first and the second cup). This will take longer than starting up VVV because there's a lot of additional stuff happening...
