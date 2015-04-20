@@ -28,4 +28,4 @@ In case you want to modify the configuration file `config/checkout-config.json`,
     - for Subversion, it should be the whole path to the branch you want to clone, for example `https://www.onthegosystems.com/misc_svn/module_manager/trunk`
     - for git, enter repository URL, but *without the `https://`*, like this: `git.onthegosystems.com/misc/vvv-for-otgs.git`
 - _credentials_: Which credentials should be used. This value should be name of a file inside `config/checkout-credentials`. That file should contain user name on the first line and password on the second line. If you're writing it manually, be careful about extra spaces and for git (only) [escape all special characters](https://en.wikipedia.org/wiki/Percent-encoding) (so instead of `jan.s@icanlocalize.com` you should write `jan.s%40icanlocalize.com`).
-- destination
+- _destination_: Path relative to WordPress root, where this resource should be put. It must not start with a slash. For example, for WPML you can enter `wp-content/plugins/sitepress-multilingual-cms`.
