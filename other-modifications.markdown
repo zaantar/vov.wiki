@@ -20,10 +20,12 @@ This tool is supposed to run during provisioning, so you don't need to run it ma
 
 ### vov_checkout configuration
 
-In case you want to modify the configuration file `config/checkout-config.json`, here's how: It should be a JSON array of objects, where each object has following properties:
+In case you want to modify the configuration file `config/checkout-config.json`, here's how: It should be a JSON array of objects, where each object has following (string) properties:
 
-- _name_: 
-- type
-- source
-- credentials
+- _name_: "Display name" of the resource, just for the purpose of easier understanding and logging.
+- _type_: Repository type, allowed values are "svn" or "git".
+- _source_: Source of the repository, depends on the type:
+    - for Subversion, it should be the whole path to the branch you want to clone, for example `https://www.onthegosystems.com/misc_svn/module_manager/trunk`
+    - for git, enter repository URL, but *without the `https://`*, like this: `git.onthegosystems.com/misc/vvv-for-otgs.git`
+- _credentials_: Which credentials should be used. This value should be name of a file inside `config/checkout-credentials`. That file should contain user name on the first line and password on the second line. If you're writing it manually, be careful about extra spaces and for git (only) [escape all special characters](https://en.wikipedia.org/wiki/Percent-encoding) (so instead of `jan.s@icanlocalize.com` you should write `jan.s%40icanlocalize.com`).
 - destination
