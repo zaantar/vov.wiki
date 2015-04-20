@@ -41,7 +41,7 @@ Once you have the requirements fulfilled,
 
 1. Open a terminal and clone this repository to some directory in your computer.
     
-    `git clone git@git.onthegosystems.com:jan/vvv-for-otgs.git vov`
+    `git clone git@git.onthegosystems.com:misc/vvv-for-otgs.git vov`
 2. Prepare the vagrant profile with our initialization wizard.
     
     `cd vov`
