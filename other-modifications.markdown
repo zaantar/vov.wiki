@@ -14,8 +14,16 @@ The OTGS certificate (http://onthegosystems.com/cacert.pem) is added during prov
 
 ## vov_checkout
 
-There is a tool for obtaining WordPress resources like plugins and themes from user-defined repositories. Currently only SVN is supported, but a GIT support will be coming very soon. Resources and possibly other settings are defined in `config/checkout-config.json`.
+There is a tool for obtaining WordPress resources like plugins and themes from user-defined repositories. Currently SSH and GIT over HTTPS are supported. Resources and possibly other settings are defined in `config/checkout-config.json`.
 
 This tool is supposed to run during provisioning, so you don't need to run it manually.
 
-Detailed description coming soon.
+### vov_checkout configuration
+
+In case you want to modify the configuration file `config/checkout-config.json`, here's how: It should be a JSON array of objects, where each object has following properties:
+
+- _name_: 
+- type
+- source
+- credentials
+- destination
