@@ -4,13 +4,13 @@ This is a helper script that can control various custom features. Basic usage is
 
     ./vov <action> [<action-specific-arguments>]
     
-Available actions are `init` and `site`, described below.
+Available actions are `init`, `site` and `version`, described below.
 
 ## init
 
 This will modify Vagrant configuration before first run. 
 
-All you need to do is to open a terminal, go into profile directory and run `./vov`. Then you will be prompted for all the information necessary and after a confirmation the configuration will be saved.
+All you need to do is to open a terminal, go into profile directory and run `./vov init`. Then you will be prompted for all the information necessary and after a confirmation the configuration will be saved.
 
 ### How to correctly initialize VOV
 
@@ -37,3 +37,9 @@ Create a site at {{<site-name>.wordpress.dev}} using the [vv](https://github.com
     ./vov site remove <site-name>
     
 Not implemented yet.
+
+## version
+
+    ./vov version
+
+This will print the VOV version number.
