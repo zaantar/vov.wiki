@@ -11,15 +11,17 @@ Note that provisioning (= the initial configuration of the Vagrant box) will tak
 
 ## Linux 
 
-1. Open a terminal and clone this repository to some directory in your computer with following command:
+1. [Install VirtualBox](https://www.virtualbox.org/wiki/Downloads) (it may also be available as a package, depending on your distribution).
+2. [Install Vagrant](https://www.vagrantup.com/downloads.html).
+3. Open a terminal and clone this repository to some directory in your computer with following command:
     
     `git clone git@git.onthegosystems.com:misc/vvv-for-otgs.git vov`
-2. Then prepare the vagrant profile with VOV's initialization wizard:
+4. Then prepare the vagrant profile with VOV's initialization wizard:
     
     `cd vov`
     
     `./vov init`
-3. Run the first vagrant up:
+5. Run the first vagrant up:
     
     `vagrant up`
 4. Now you should have a running Vagrant (VOV) box.
