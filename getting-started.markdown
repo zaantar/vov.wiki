@@ -1,6 +1,6 @@
 # Getting started
 
-Once you have the requirements fulfilled,
+Once you have the [requirements](home#requirements) fulfilled,
 
 1. Open a terminal and clone this repository to some directory in your computer with following command:
     
