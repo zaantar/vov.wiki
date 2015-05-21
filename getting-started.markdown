@@ -40,9 +40,21 @@ This worked for me on Windows 8 32bit:
 2. [Download and install VirtualBox](https://www.virtualbox.org/wiki/Downloads).
 3. [Download and install Vagrant](https://www.vagrantup.com/downloads.html).
 4. Install your certificate for GitLab, if you're using it (copy `id_rsa` and `id_rsa.pub` to `.ssh` directory in your Cygwin home, which is usually something like `C:/cygwin/home/your_username/.ssh`).
-5. Set read/write access to `C:/Windows/System32/drivers/etc/hosts` for your user (open file properties and then follow hints from screenshots)
+5. Set read/write access to `C:/Windows/System32/drivers/etc/hosts` for your user (open file properties and then follow hints from screenshots below).
+6. Clone VOV. Open the Cygwin terminal and run this command:
+
+    git clone git@git.onthegosystems.com:misc/vvv-for-otgs.git vov
+7. Then prepare the vagrant profile with VOV's initialization wizard:
+    
+    `cd vov`
+    
+    `./vov init`
+8. Run the first vagrant up:
+    
+    `vagrant up`
+9. Now you should have a running Vagrant (VOV) box.
+
+### Hints for setting up file permissions for C:/Windows/System32/drivers/etc/hosts
+
 ![etc/hosts permissions 1](https://git.onthegosystems.com/uploads/misc/vvv-for-otgs/616f65b5be/2015-05-20_17_16_01-Program_Manager.png)
 ![etc/hosts permissions 2](https://git.onthegosystems.com/uploads/misc/vvv-for-otgs/97850db2ee/2015-05-20_17_16_43-Program_Manager.png)
-
-6. Clone VOV: git clone git@git.onthegosystems.com:misc/vvv-for-otgs.git vov
-7. vagrant up
