@@ -12,9 +12,9 @@ This will modify Vagrant configuration before first run. Currently it only allow
 
 All you need to do is to open a terminal, go into profile directory and run `./vov`. Then you will be prompted for all the information necessary and after a confirmation the configuration will be saved.
 
-**Note: VOVfile**
+### Note: VOVfile
 
-Custom configuration is stored in a VOVfile, which is processed in the same way as [Customfile](https://github.com/Varying-Vagrant-Vagrants/VVV/wiki/Customising-your-Vagrant%27s-attributes-and-parameters). You should not edit it because it may get overwritten if you run the script again. Use Customfile instead, if you need to.
+Custom configuration for Vagrant is stored in a VOVfile, which is processed in the same way as [Customfile](https://github.com/Varying-Vagrant-Vagrants/VVV/wiki/Customising-your-Vagrant%27s-attributes-and-parameters). You should not edit it because it may get overwritten if you run the script again. Use Customfile instead, if you need to.
 
 ## site
 
