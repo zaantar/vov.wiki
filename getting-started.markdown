@@ -28,7 +28,7 @@ Note that provisioning (= the initial configuration of the Vagrant box) will tak
 
 ## OS X
 
-The instructions are same as for Linux. But I haven't had the possibility to test this, so please ping me if you try and do (or don't) encounter any problems.
+The instructions are same as for Linux. But I haven't had the chance to test this, so please ping me if you try and do (or don't) encounter any problems.
 
 ## Windows
 
