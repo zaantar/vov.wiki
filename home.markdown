@@ -22,10 +22,15 @@ These features have been added on top of what VVV offers:
 
 ## Requirements
 
-Not sure exactly, this will be determined in the future. It should without any doubt run on any sane Ubuntu-based OS from 12.04 above (that's what I've tested). If you try different platform and it works for you, please be so kind to [report it to me](mailto:jans.s@icanlocalize.com).
+### Operating system
 
-- *nix
-- bash
+Those OSes listed below have been tested. If you try different platform and it works for you, please be so kind to [report it to me](mailto:jans.s@icanlocalize.com).
+
+- It should without any doubt run on any sane Ubuntu-based OS from 12.04 above
+- Windows 8 or 8.1, 32bit or 64bit
+
+### Other requirements
+
 - [VVV's requirements](https://github.com/Varying-Vagrant-Vagrants/VVV#software-requirements)
 - at least 1GB free RAM (above your usual usage)... or a swapfile and lot of patience.
 
@@ -37,17 +42,4 @@ If you want to get involved more, which will be also highly appreciated, just [p
 
 ## Getting started
 
-Once you have the requirements fulfilled,
-
-1. Open a terminal and clone this repository to some directory in your computer with following command:
-    
-    `git clone git@git.onthegosystems.com:misc/vvv-for-otgs.git vov`
-2. Then prepare the vagrant profile with VOV's initialization wizard:
-    
-    `cd vov`
-    
-    `./vov init`
-3. Run the [first vagrant up](https://github.com/Varying-Vagrant-Vagrants/VVV#the-first-vagrant-up) and enjoy a cup of coffee or seven while waiting for it to finish. Note that you may get prompted for user password shortly after this process start (at some point between the first and the second cup of coffee). This will take longer than starting up VVV because there's a lot of additional stuff happening...
-    
-    `vagrant up`
-4. Now you should have a running Vagrant (VOV) box.
+Please refer to [this page](getting-started) for instructions.
