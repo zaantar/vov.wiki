@@ -36,9 +36,9 @@ Again, these instructions sure don't cover all possible scenarios. So, if you en
 
 This worked for me on Windows 8 32bit:
 
-1. Install Cygwin from [https://cygwin.com/install.html]. During setup, you need to select git package to be installed (all --> Devel --> git).
-2. [Download and install VirtualBox](https://www.virtualbox.org/wiki/Downloads).
-3. [Download and install Vagrant](https://www.vagrantup.com/downloads.html).
+1. [Install Cygwin](https://cygwin.com/install.html). During setup, you need to select the `git` package to be installed (all --> Devel --> git).
+2. [Install VirtualBox](https://www.virtualbox.org/wiki/Downloads).
+3. [Install Vagrant](https://www.vagrantup.com/downloads.html).
 4. Install your certificate for GitLab, if you're using it (copy `id_rsa` and `id_rsa.pub` to `.ssh` directory in your Cygwin home, which is usually something like `C:/cygwin/home/your_username/.ssh`).
 5. Set read/write access to `C:/Windows/System32/drivers/etc/hosts` for your user account (open file properties and then follow hints from screenshots below).
 6. Clone VOV. Open the Cygwin terminal and run this command:
