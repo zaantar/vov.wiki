@@ -46,12 +46,12 @@ I will be grateful for any ideas, feature requests, suggestions or criticism. Pl
 
 If you want to get involved more, which will be also highly appreciated, just [ping me](mailto:jan.s@icanlocalize.com).
 
-## Getting started
-
-Please refer to [this page](getting-started) for instructions.
-
-## License, warranties, security notice
+## License, warranties, security notice - please read
 
 This project is released under the [MIT License](http://opensource.org/licenses/MIT), which also means without any kind of warranty.
 
 You should also know that possible security issues (like passwords stored in plaintext) haven't been addressed, so **it is your own responsibility to run VOV in secure environment**.
+
+## Getting started
+
+Continue to [this page](getting-started) for instructions.
