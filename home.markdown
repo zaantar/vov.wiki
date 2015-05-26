@@ -6,18 +6,24 @@ This is a fork of Varying Vagrants Vagrant with improvements for OTGS, especiall
 
 If you don't know [Varying Vagrant Vagrants](https://github.com/Varying-Vagrant-Vagrants/VVV), you really should get familiar with it before you continue. Here is a nice [Getting Started guide](http://webdevstudios.com/2015/01/14/getting-started-vagrant-vvv-local-development/).
 
-Please keep in mind that this project is very much under development. You can take a look at [list of ideas](ideas) or [issue tracker](https://git.onthegosystems.com/jan/vvv-for-otgs/issues) to see what you can expect. Also, currently only Linux is really supported, but that will hopefully change as I gain more experience (and access to OS X at some point in the future).
+Please keep in mind that this project is very much under development. You can take a look at [list of ideas](ideas) or [issue tracker](https://git.onthegosystems.com/jan/vvv-for-otgs/issues) to see what you can expect. Also, only some selected platforms are supported (I'm working on that).
 
 ## Features
 
 These features have been added on top of what VVV offers:
 
-- Easy 32bit architecture support and few other tweaks. Now you can (again) run VOV even on a computer with 32bit architecture. All you need to do is run an [init script](vov-sh) before you run `vagrant up` for the first time.
+- Easy Vagrant re-configuration
+    - 32bit architecture support. Now you can (again) run VOV even on a computer with 32bit architecture. 
+    - Low memory mode
+    - Two CPU core mode
+    - Automatic installation of Vagrant plugins
+    - You should be required to enter your GIT and SVN credentials only once.
+    - All you need to do is run an [init script](vov-sh) before you run `vagrant up` for the first time.
+- **Checkout/cloning of OTGS plugins and themes from our repositories, automatically, on all sites.** You only need to provide your credentials when running the init script. Everything else is completely automated and be [easily reconfigured](other-modifications).
 - A set of [various WordPress sites](site-management) with different versions.
 - [Set of pre-installed plugins](default-plugins) from WordPress plugin repository. Easily customizable.
-- **Checkout/cloning of OTGS plugins and themes from our repositories, automatically, on all sites.** You only need to provide your credentials when running the init script. Everything else is completely automated and be [easily reconfigured](other-modifications).
 - Easy [creating and deleting](site-management) of WordPress sites.
-- For those who like to work with command line, there is a plenty of [pre-defined bash aliases and other tools](cmdline-tools).
+- Plenty of [tools, scripts and pre-defined bash aliases](cmdline-tools) for those who like to work with command line
 - Few other [minor modifications](other-modifications).
 
 ## Requirements
