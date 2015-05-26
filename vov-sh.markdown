@@ -28,11 +28,13 @@ Custom configuration for Vagrant is stored in a VOVfile, which is processed in t
 
 ## up, halt, suspend
 
-    ./vov up
-    ./vov halt
-    ./vov suspend
+    ./vov up [<vagrant-args>]
+    ./vov halt [<vagrant-args>]
+    ./vov suspend [<vagrant-args>]
 
 These actions are just the same as `vagrant up`, `vagrant halt` and `vagrant suspend`, but with one small pleasant difference. Normally, Vagrant updates the `hosts` file during those actions and that requires (at least on Linux) superuser privileges. When you run these actions, `vov`  will ask for your password (while running the `sudo` command) _at the very beginning_. So you don't have to remember to wait a keep checking if the password prompt is already there.
+
+Additional arguments (`<vagrant-args>`) will be passed directly to Vagrant.
 
 ## site
 
