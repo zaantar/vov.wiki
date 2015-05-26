@@ -43,7 +43,7 @@ Create or remove a WordPress site in VVV.
 
     ./vov site create <site-name>
     
-Create a site at {{<site-name>.wordpress.dev}} using the [vv](https://github.com/bradp/vv) utility. Site name must, obviously, contain only characters allowed in a domain name. A summary of actions to be performed shows and user confirmation is required before anything happens.
+Create a site at `<site-name>.wordpress.dev` using the [vv](https://github.com/bradp/vv) utility. Site name must, obviously, contain only characters allowed in a domain name. A summary of actions to be performed shows and user confirmation is required before anything happens.
 
     ./vov site remove <site-name>
     
