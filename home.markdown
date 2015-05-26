@@ -49,3 +49,9 @@ If you want to get involved more, which will be also highly appreciated, just [p
 ## Getting started
 
 Please refer to [this page](getting-started) for instructions.
+
+## License, warranties, security notice
+
+This project is released under the [MIT License](http://opensource.org/licenses/MIT), which also means without any kind of warranty.
+
+You should also know that possible security issues (like passwords stored in plaintext) haven't been addressed, so **it is your own responsibility to run VOV in secure environment**.
