@@ -20,9 +20,17 @@ Custom configuration is stored in a VOVfile, which is processed in the same way 
 
 Create or remove a WordPress site in VVV.
 
-    ./vov site create <site-name>
+### Creating sites
+
+    ./vov site create <site-name> [<options>]
     
-Create a site at {{<site-name>.wordpress.dev}} using the [vv](https://github.com/bradp/vv) utility. Site name must, obviously, contain only characters allowed in a domain name. A summary of actions to be performed shows and user confirmation is required before anything happens.
+Create a site at {{<site-name>.wordpress.dev}} using the [vv] utility. Site name must, obviously, contain only characters allowed in a domain name. A summary of actions to be performed shows and user confirmation is required before anything happens.
+
+You can specify additional options:
+
+- `--bundle <bundle-name> <bundle-version>`: This will install chosen version of a specified bundle of assets. See [vov_bundle_checkout] for details.
+
+### Removing sites
 
     ./vov site remove <site-name>
     
