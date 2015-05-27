@@ -4,17 +4,38 @@ This is a helper script that can control various custom features. Basic usage is
 
     ./vov <action> [<action-specific-arguments>]
     
-Available actions are `init` and `site`, described below.
+Available actions are described below.
 
 ## init
 
-This will modify Vagrant configuration before first run. Currently it only allows you to change the used Vagrant box from 64bit to 32bit version, so you can use it even on old computers with 32bit architecture (or without VT-x support).
+This will modify Vagrant configuration before first run. 
 
-All you need to do is to open a terminal, go into profile directory and run `./vov`. Then you will be prompted for all the information necessary and after a confirmation the configuration will be saved.
+All you need to do is to open a terminal, go into profile directory and run `./vov init`. Then you will be prompted for all the information necessary and after a confirmation the configuration will be saved.
 
-**Note: VOVfile**
+### How to correctly initialize VOV
 
-Custom configuration is stored in a VOVfile, which is processed in the same way as [Customfile](https://github.com/Varying-Vagrant-Vagrants/VVV/wiki/Customising-your-Vagrant%27s-attributes-and-parameters). You should not edit it because it may get overwritten if you run the script again. Use Customfile instead, if you need to.
+You need to decide few things when initializing VOV. The script will ask you about those:
+
+1. _Do you want to use a 32bit box instead of 64bit?_ - Makes sense on old computers with 32bit architecture (or 64bit without VT-x support).
+2. _Activate low-memory mode for the box?_ - This will give significantly less memory to the Vagrant box (384MB instead of 1GB). Use this when you don't have overabundance of free RAM on your machine.
+3. _Install Vagrant plugins recommended by VVV?_ - Those are important for VOV to work properly. Choose no only if you already have them (that will save some time). Note for Windows users: It's quite possible that you encounter some trouble here. In that case please ping me. I will be able to update this when I gain more experience.
+4. _Should the box have two CPU cores instead of one?_ - If your machine is strong enough and has four CPU cores or more, you should definitely consider this.
+5. Then you will be prompted for SVN and GIT credentials. You can choose not to enter them by leaving the user names empty. But they are needed for the [vov_checkout](other-modifications#vov_checkout) tool to work. Read it's [documentation](other-modifications#vov_checkout-configuration) if you want to change those credentials later.
+
+### Note: VOVfile
+
+Custom configuration for Vagrant is stored in a VOVfile, which is processed in the same way as [Customfile](https://github.com/Varying-Vagrant-Vagrants/VVV/wiki/Customising-your-Vagrant%27s-attributes-and-parameters). You should not edit it because it may get overwritten if you run the script again. Use Customfile instead, if you need to.
+
+## up, halt, suspend, destroy
+
+    ./vov up [<vagrant-args>]
+    ./vov halt [<vagrant-args>]
+    ./vov suspend [<vagrant-args>]
+    ./vov destroy [<vagrant-args>]
+
+These actions are just the same as `vagrant up`, `vagrant halt`, `vagrant suspend` and `vagrant destroy`, but with one small pleasant difference. Normally, Vagrant updates the `hosts` file during those actions and that requires (at least on Linux) superuser privileges. When you run these actions, `vov`  will ask for your password (while running the `sudo` command) _at the very beginning_. So you don't have to remember to wait a keep checking if the password prompt is already there.
+
+Additional arguments (`<vagrant-args>`) will be passed directly to Vagrant (useful for `./vov up --provision`).
 
 ## site
 
@@ -24,7 +45,7 @@ Create or remove a WordPress site in VVV.
 
     ./vov site create <site-name> [<options>]
     
-Create a site at {{<site-name>.wordpress.dev}} using the [vv] utility. Site name must, obviously, contain only characters allowed in a domain name. A summary of actions to be performed shows and user confirmation is required before anything happens.
+Create a site at ``<site-name>.wordpress.dev`` using the [vv] utility. Site name must, obviously, contain only characters allowed in a domain name. A summary of actions to be performed shows and user confirmation is required before anything happens.
 
 You can specify additional options:
 
@@ -33,5 +54,11 @@ You can specify additional options:
 ### Removing sites
 
     ./vov site remove <site-name>
-    
-Not implemented yet.
+
+Remove the site <site-name> (previously created by `./vov site create <site-name>`) using the vv utility.
+
+## version
+
+    ./vov version
+
+This will print the VOV version number.
