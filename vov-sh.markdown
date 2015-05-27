@@ -4,7 +4,7 @@ This is a helper script that can control various custom features. Basic usage is
 
     ./vov <action> [<action-specific-arguments>]
     
-Available actions are `init`, `site` and `version`, described below.
+Available actions are described below.
 
 ## init
 
@@ -46,8 +46,8 @@ Create or remove a WordPress site in VVV.
 Create a site at `<site-name>.wordpress.dev` using the [vv](https://github.com/bradp/vv) utility. Site name must, obviously, contain only characters allowed in a domain name. A summary of actions to be performed shows and user confirmation is required before anything happens.
 
     ./vov site remove <site-name>
-    
-Not implemented yet.
+
+Remove the site <site-name> (previously created by `./vov site create <site-name>`) using the vv utility.
 
 ## version
 
