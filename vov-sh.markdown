@@ -26,14 +26,16 @@ You need to decide few things when initializing VOV. The script will ask you abo
 
 Custom configuration for Vagrant is stored in a VOVfile, which is processed in the same way as [Customfile](https://github.com/Varying-Vagrant-Vagrants/VVV/wiki/Customising-your-Vagrant%27s-attributes-and-parameters). You should not edit it because it may get overwritten if you run the script again. Use Customfile instead, if you need to.
 
-## up, halt, suspend, destroy
+## up, halt, suspend, destroy, provision, ssh
 
-    ./vov up [<vagrant-args>]
-    ./vov halt [<vagrant-args>]
-    ./vov suspend [<vagrant-args>]
     ./vov destroy [<vagrant-args>]
+    ./vov halt [<vagrant-args>]
+    ./vov provision [<vagrant-args>]
+    ./vov ssh [<vagrant-args>]
+    ./vov suspend [<vagrant-args>]
+    ./vov up [<vagrant-args>]
 
-These actions are just the same as `vagrant up`, `vagrant halt`, `vagrant suspend` and `vagrant destroy`, but with one small pleasant difference. Normally, Vagrant updates the `hosts` file during those actions and that requires (at least on Linux) superuser privileges. When you run these actions, `vov`  will ask for your password (while running the `sudo` command) _at the very beginning_. So you don't have to remember to wait a keep checking if the password prompt is already there.
+These actions are just the same as `vagrant up`, `vagrant halt`, etc., but with one small pleasant difference. Normally, Vagrant updates the `hosts` file during those actions and that requires (at least on Linux) superuser privileges. When you run these actions, `vov`  will ask for your password (while running the `sudo` command) _at the very beginning_. So you don't have to remember to wait a keep checking if the password prompt is already there.
 
 Additional arguments (`<vagrant-args>`) will be passed directly to Vagrant (useful for `./vov up --provision`).
 
@@ -61,8 +63,7 @@ Remove the site <site-name> (previously created by `./vov site create <site-name
 
     ./vov install-shortcut
 
-Linux only. This will create a symbolic link in `/usr/local/bin` leading to this script, so after running this you can
-invoke it from any path in your system (just type `vov`, not only `./vov` from vov project root).
+Linux only. This will create a symbolic link in `/usr/local/bin` leading to this script, so after running this you can invoke it from any path in your system (just type `vov`, not only `./vov` from vov project root).
 
 ## version
 
