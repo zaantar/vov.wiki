@@ -12,9 +12,8 @@ You can find more information about vv on the [project GitHub page](https://gith
 
 This is a list of selected commands that I've personally found useful. It might grow over time.
 
-    ./vov vv list
+- `./vov vv list`: List names and URLs of all the installed WordPress sites.
 
-List names and URLs of all the installed WordPress sites.
 
 ## Custom modifications
 
