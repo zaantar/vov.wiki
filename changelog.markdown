@@ -18,11 +18,11 @@
     - Better knowledge of the environment (platform, cpu architecture, project path)
     - Command for creating a symlink to the script (executable from any directory) `./vov install-link`
     - Several "shortcut" commands for invoking vagrant or vv commands.
+    - Add possibility to create a "clear" site without running vov_checkout during provisioning (`./vov site create <site-name> --clear`).
 - vov_checkout
     - Attempt at Git repo support
     - skip resource if destination already exists
     - Fix vov_checkout call for the wp352 site
-    - Add possibility to create a "clear" site without running vov_checkout during provisioning (`./vov site create <site-name> --clear`).
 - Updated checkout-config.json to use Toolset Starter theme instead of Toolset Bootstrap.
 - Added default plugins for all sites: Duplicator, Adminer
 - Modifications to the vv tool
