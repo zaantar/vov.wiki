@@ -75,6 +75,6 @@ This will print the VOV version number.
 
     ./vov vv [<args>]
 
-Invoke the [vv] tool with arbitrary arguments. 
+Invoke the [vv](vv) tool with arbitrary arguments. 
 
 Can be very useful when you have the symlink to `./vov` installed, so you can run also `vv` from anywhere. For example, `vov vv list` will immediately produce a list of all sites that you have configured.
