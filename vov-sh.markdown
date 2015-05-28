@@ -45,7 +45,7 @@ Create or remove a WordPress site in VVV.
 
     ./vov site create <site-name> [<options>]
     
-Create a site at ``<site-name>.wordpress.dev`` using the [vv] utility. Site name must, obviously, contain only characters allowed in a domain name. A summary of actions to be performed shows and user confirmation is required before anything happens.
+Create a site at `<site-name>.wordpress.dev` using the [vv] utility. Site name must, obviously, contain only characters allowed in a domain name. A summary of actions to be performed shows and user confirmation is required before anything happens.
 
 You can specify additional options:
 
@@ -56,6 +56,13 @@ You can specify additional options:
     ./vov site remove <site-name>
 
 Remove the site <site-name> (previously created by `./vov site create <site-name>`) using the vv utility.
+
+## install-shortcut
+
+    ./vov install-shortcut
+
+Linux only. This will create a symbolic link in `/usr/local/bin` leading to this script, so after running this you can
+invoke it from any path in your system (just type `vov`, not only `./vov` from vov project root).
 
 ## version
 
