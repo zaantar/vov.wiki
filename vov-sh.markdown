@@ -6,6 +6,12 @@ This is a helper script that can control various custom features. Basic usage is
     
 Available actions are described below.
 
+## install-shortcut
+
+    ./vov install-shortcut
+
+Linux only. This will create a symbolic link in `/usr/local/bin` leading to this script, so after running this you can invoke it from any path in your system (just type `vov`, not only `./vov` from vov project root).
+
 ## init
 
 This will modify Vagrant configuration before first run. 
@@ -58,12 +64,6 @@ You can specify additional options:
     ./vov site remove <site-name>
 
 Remove the site <site-name> (previously created by `./vov site create <site-name>`) using the vv utility.
-
-## install-shortcut
-
-    ./vov install-shortcut
-
-Linux only. This will create a symbolic link in `/usr/local/bin` leading to this script, so after running this you can invoke it from any path in your system (just type `vov`, not only `./vov` from vov project root).
 
 ## version
 
