@@ -47,6 +47,12 @@ These actions are just the same as `vagrant up`, `vagrant halt`, etc., but with 
 
 Additional arguments (`<vagrant-args>`) will be passed directly to Vagrant (useful for `./vov up --provision`).
 
+## list
+
+    ./vov list
+
+Print a list of all WordPress sites available (their names and URLs).
+
 ## site
 
 Create or remove a WordPress site in VVV.
@@ -80,3 +86,9 @@ This will print the VOV version number.
 Invoke the [vv](vv) tool with arbitrary arguments. 
 
 Can be very useful when you have the symlink to `./vov` installed, so you can run also `vv` from anywhere. For example, `vov vv list` will immediately produce a list of all sites that you have configured.
+
+## v
+
+    ./vov v [<args>]
+
+Pass commands to Vagrant. Same as for the `vv` command, this can be useful if you have the symlink to this script installed.
