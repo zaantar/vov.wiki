@@ -14,4 +14,4 @@ The OTGS certificate (http://onthegosystems.com/cacert.pem) is added during prov
 
 ## vov_checkout
 
-There is a tool for obtaining WordPress resources like plugins and themes from user-defined repositories. For details, see the [vov_checkout] page.
+There is a tool for obtaining WordPress resources like plugins and themes from user-defined repositories. For details, see the [vov_checkout](vov_checkout) page.
