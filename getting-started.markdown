@@ -5,7 +5,7 @@ Basically, there are only few simple steps:
 1. Install Vagrants and Virtualbox.
 2. Clone VOV from this repository.
 3. Run VOV initialization script (you can read about it [here](vov-sh#init)).
-4. Start the vagrant and watch the magic happening on the terminal. Or just enjoy a cup of coffee (or seven) while waiting for it to finish. 
+4. Start the vagrant and watch the magic happening on the terminal. Or just enjoy a cup of coffee (or seven :p) while waiting for it to finish. 
 
 Note that provisioning (= the initial configuration of the Vagrant box) will take longer than [provisioning in VVV](https://github.com/Varying-Vagrant-Vagrants/VVV#the-first-vagrant-up) because there's a lot of additional stuff happening...
 
