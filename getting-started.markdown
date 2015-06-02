@@ -24,7 +24,8 @@ Note that provisioning (= the initial configuration of the Vagrant box) will tak
 5. Run the first vagrant up:
     
     `./vov up`
-6. Now you should have a running Vagrant (VOV) box. I stronly recommend to create a link to the vov script so you can run it from any path in your system
+6. Now you should have a running Vagrant (VOV) box. 
+7. I strongly recommend to create a link to the vov script so you can run it from any path in your system
 
     `./vov install-link`
 
@@ -59,6 +60,11 @@ This worked for me on Windows 8 32bit:
     
     `vagrant up`
 9. Now you should have a running Vagrant (VOV) box.
+10. I strongly recommend to create a link to the vov script so you can run it from any path in your system
+
+    `./vov install-link`
+
+    [Details here](https://git.onthegosystems.com/misc/vvv-for-otgs/wikis/vov-sh#install-link).
 
 ### Hints for setting up file permissions for C:/Windows/System32/drivers/etc/hosts
 
