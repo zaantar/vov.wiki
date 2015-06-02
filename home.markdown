@@ -66,6 +66,8 @@ People who helped in any way to make VOV a better place to live ;)
 >
 > Riccardo
 
+Big thanks to you all!
+
 ## License, warranties, security notice - please read
 
 This project is released under the [MIT License](http://opensource.org/licenses/MIT), which also means that it comes **without any kind of warranty**.
