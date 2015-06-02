@@ -10,7 +10,9 @@ Available actions are described below.
 
     ./vov install-link
 
-Linux only. This will create a symbolic link in `/usr/local/bin` leading to this script, so after running this you can invoke it from any path in your system (just type `vov`, not only `./vov` from vov project root).
+This will create a symbolic link in `/usr/local/bin` leading to this script, so after running this you can invoke it from any path in your system (just type `vov`, not only `./vov` from vov project root).
+
+Tested on Linux and Cygwin.
 
 ## init
 
