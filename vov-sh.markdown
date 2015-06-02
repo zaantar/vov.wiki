@@ -28,7 +28,7 @@ You need to decide few things when initializing VOV. The script will ask you abo
 2. _Activate low-memory mode for the box?_ - This will give significantly less memory to the Vagrant box (384MB instead of 1GB). Use this when you don't have overabundance of free RAM on your machine.
 3. _Install Vagrant plugins recommended by VVV?_ - Those are important for VOV to work properly. Choose no only if you already have them (that will save some time). Note for Windows users: It's quite possible that you encounter some trouble here. In that case please ping me. I will be able to update this when I gain more experience.
 4. _Should the box have two CPU cores instead of one?_ - If your machine is strong enough and has four CPU cores or more, you should definitely consider this.
-5. Then you will be prompted for SVN and GIT credentials. You can choose not to enter them by leaving the user names empty. But they are needed for the [vov_checkout](other-modifications#vov_checkout) tool to work. Read it's [documentation](other-modifications#vov_checkout-configuration) if you want to change those credentials later. Note that **for git, you should use your username asit is defined in your [account settings](https://git.onthegosystems.com/profile/account)**.
+5. Then you will be prompted for SVN and GIT credentials. You can choose not to enter them by leaving the user names empty. But they are needed for the [vov_checkout](vov_checkout) tool to work. Read it's [documentation](other-modifications#vov_checkout-configuration) if you want to change those credentials later. Note that **for git, you should use your username asit is defined in your [account settings](https://git.onthegosystems.com/profile/account)**.
 
 ### Note: VOVfile
 
