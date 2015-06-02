@@ -24,7 +24,11 @@ Note that provisioning (= the initial configuration of the Vagrant box) will tak
 5. Run the first vagrant up:
     
     `./vov up`
-4. Now you should have a running Vagrant (VOV) box.
+6. Now you should have a running Vagrant (VOV) box. I stronly recommend to create a link to the vov script so you can run it from any path in your system
+
+    ./vov install-link
+
+[Details here](https://git.onthegosystems.com/misc/vvv-for-otgs/wikis/vov-sh#install-link).
 
 ## OS X
 
