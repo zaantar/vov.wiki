@@ -58,7 +58,7 @@ This worked for me on Windows 8 32bit:
     `./vov init`
 8. Run the first vagrant up:
     
-    `vagrant up`
+    `./vov up`
 9. Now you should have a running Vagrant (VOV) box.
 10. I strongly recommend to create a link to the vov script so you can run it from any path in your system
 
