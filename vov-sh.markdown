@@ -59,7 +59,7 @@ Print a list of all WordPress sites available (their names and URLs).
 
 Execute a command inside the box. Before executing, [bash aliases](cmdline-tools) are loaded, so you can profit from them here as well.
 
-It is safer to enter the command in single quotes so that bash on your local computer doesn't process it in an undesired way (for example, `./vov run ~/something` will actually replace `~` by path to your home directory *on the local machine*, not in the box). This way you can also run more commands at once: `./vov run 'command1; command2;'`. 
+It is safer to enter the command in single quotes so that bash on your local computer doesn't process it in an undesired way (for example, `./vov run ~/something` will actually replace `~` by path to your home directory *on the local machine*, not in the box). This way you can also run more commands at once: `./vov run 'command1; command2'`. 
 
 You might see few errors like `bash: cannot set terminal process group (-1): Inappropriate ioctl for device`, but you can ignore them. They're non-critical bash bugs and I can't do anything about them.
 
