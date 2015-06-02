@@ -12,6 +12,14 @@ In my experience, running ack inside Vagrant box is much slower than doing it on
 
 The OTGS certificate (http://onthegosystems.com/cacert.pem) is added during provisioning, so that git doesn't complain when connecting to GitLab repositories.
 
+## repository_update
+
+Script that updates all git or svn repositories in a directory, which is available inside the box.
+
+It recursively traverses given directories and looks for svn or git repositories. When a repo is found, it is updated (`svn up` or `git pull`) and if the update succeeds, it's subdirs are not traversed anymore.
+
+It accepts a list of paths as arguments. If none are provided, current directory is used instead.
+
 ## vov_checkout
 
 There is a tool for obtaining WordPress resources like plugins and themes from user-defined repositories. For details, see the [vov_checkout](vov_checkout) page.
