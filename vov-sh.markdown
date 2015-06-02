@@ -53,6 +53,12 @@ Additional arguments (`<vagrant-args>`) will be passed directly to Vagrant (usef
 
 Print a list of all WordPress sites available (their names and URLs).
 
+## run
+
+    ./vov run <command>
+
+Execute a command inside the box. Before executing, [bash aliases](cmdline-tools) are loaded, so you can profit from them here as well.
+
 ## site
 
 Create or remove a WordPress site in VVV.
@@ -89,6 +95,6 @@ Can be very useful when you have the symlink to `./vov` installed, so you can ru
 
 ## v
 
-    ./vov v [<args>]
+    ./vov v <command>
 
 Pass commands to Vagrant. Same as for the `vv` command, this can be useful if you have the symlink to this script installed.
