@@ -7,4 +7,3 @@ TODOs and ideas that need further investigation. After processing, I will create
 - shortcuts to update everything from trunk
 - bash aliases
     - wp cli: activate all toolset plugins and theme
-- proper documentation
