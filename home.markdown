@@ -4,6 +4,8 @@ or... just *VOV!*
 
 This is a fork of VVV (Varying Vagrants Vagrant) with improvements for OTGS, especially for the purposes of Toolset development. It's a free-time project but I hope it will be beneficial to others, too. 
 
+**Please take time to read this documentation before you start, it will be worth it.**
+
 ## So, what is VVV, Vagrant and all this stuff?
 
 Basically, Vagrant is a tool that provides a relatively easy way to automatically create and run a virtual computer on your machine. VVV is a configuration for Vagrant that automatically installs web server and lots of other tools, and installs several WordPress sites on it. 
@@ -56,9 +58,15 @@ If you want to get involved more, which will be also highly appreciated, just [p
 
 Also, **this documentation needs improvement**.
 
+### Contributors
+
+People who helped in any way to make VOV a better place to live ;)
+
+Dario, Riccardo
+
 ## License, warranties, security notice - please read
 
-This project is released under the [MIT License](http://opensource.org/licenses/MIT), which also means without any kind of warranty.
+This project is released under the [MIT License](http://opensource.org/licenses/MIT), which also means that it comes **without any kind of warranty**.
 
 You should also know that possible security issues (like passwords stored in plaintext) haven't been addressed, so **it is your own responsibility to run VOV in secure environment**.
 
