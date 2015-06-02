@@ -19,6 +19,7 @@
     - Command for creating a symlink to the script (executable from any directory) `./vov install-link`
     - Several "shortcut" commands for invoking vagrant or vv commands.
     - Add possibility to create a "clear" site without running vov_checkout during provisioning (`./vov site create <site-name> --clear`).
+    - Implemented `vov run` command to quickly execute commands within the box
 - vov_checkout
     - Attempt at Git repo support
     - skip resource if destination already exists
@@ -32,3 +33,8 @@
 - Provisioning
     - Also install phpDocumentor on the box.
     - Minor bugs fixed.
+- Added `types_full` and `types_embedded` commands for switching between embedded and full version of Types. Details [here](https://git.onthegosystems.com/misc/vvv-for-otgs/wikis/cmdline-tools#toolset-stuff).
+- Solved issues with SVN credentials storing
+- Implemented tool for recursive repository updating, based on [Dario's idea](https://onthegosystems.myjetbrains.com/youtrack/issue/oursystem-401#comment=102-36484) (`vov repo update` and `repository_update`)
+- Lots of cosmetic improvements.
+- Started a contributors list on the Home page.
