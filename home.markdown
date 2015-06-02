@@ -2,13 +2,19 @@
 
 or... just *VOV!*
 
-This is a fork of Varying Vagrants Vagrant with improvements for OTGS, especially for the purposes of Toolset development. It's a free-time project but I hope it will be beneficial to others, too. 
+This is a fork of VVV (Varying Vagrants Vagrant) with improvements for OTGS, especially for the purposes of Toolset development. It's a free-time project but I hope it will be beneficial to others, too. 
 
-If you don't know [Varying Vagrant Vagrants](https://github.com/Varying-Vagrant-Vagrants/VVV), you really should get familiar with it before you continue. Here is a nice [Getting Started guide](http://webdevstudios.com/2015/01/14/getting-started-vagrant-vvv-local-development/).
+## What is VVV, Vagrant and all this stuff?
 
-Please keep in mind that this project is very much under development. You can take a look at [list of ideas](ideas) or [issue tracker](https://git.onthegosystems.com/jan/vvv-for-otgs/issues) to see what you can expect. Also, only some selected platforms are supported (I'm working on that).
+Basically, Vagrant is a tool that provides a relatively easy way to automatically create and run a virtual computer on your machine. VVV is a configuration for Vagrant that automatically installs web server and lots of other tools, and installs several WordPress sites on it. 
+
+VVV does most of the heavy lifting... and I would really recommend you to read this nice [Getting Started guide](http://webdevstudios.com/2015/01/14/getting-started-vagrant-vvv-local-development/) to get the general idea about what it can do and what are the benefits.
+
+VOV is built on top of VVV, adding more nice features, tools and improvements. 
 
 ## Features
+
+Please keep in mind that this project is very much under development. You can take a look at [list of ideas](ideas) or [issue tracker](https://git.onthegosystems.com/jan/vvv-for-otgs/issues) to see what you can expect. Also, only some selected platforms are supported (I'm working on that).
 
 These features have been added on top of what VVV offers:
 
@@ -33,7 +39,7 @@ These features have been added on top of what VVV offers:
 Those OSes listed below have been tested. If you try different platform and it works for you, please be so kind to [report it to me](mailto:jans.s@icanlocalize.com).
 
 - It should without any doubt run on any sane Ubuntu-based OS from 12.04 above
-- Windows 8 or 8.1, 32bit or 64bit
+- Windows 8 or 8.1, 32bit or 64bit (via Cygwin)
 
 ### Other requirements
 
