@@ -1,4 +1,4 @@
-# vov sh
+# vov
 
 This is a helper script that can control various custom features. Basic usage is to open a terminal, go into profile directory and run:
 
