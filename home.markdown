@@ -62,7 +62,8 @@ Also, **this documentation needs improvement**.
 
 People who helped in any way to make VOV a better place to live ;)
 
-Dario, Riccardo
+> Dario
+> Riccardo
 
 ## License, warranties, security notice - please read
 
