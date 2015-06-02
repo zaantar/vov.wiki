@@ -53,6 +53,16 @@ Additional arguments (`<vagrant-args>`) will be passed directly to Vagrant (usef
 
 Print a list of all WordPress sites available (their names and URLs).
 
+## repo
+
+    ./vov repo update [<site-name>|--all]
+
+Batch action with repositories. Currently only update is implemented.
+
+This will recursively traverse all directories and look for subversion or git repositories. If a repository is found, it will be updated (`svn up` or `git pull`). You can specify a site name that should be examined and updated (e.g. `wordpress-trunk`) or `--all`, which will update everything in the `/www` directory. If you don't specify any arguments, the default site (`wordpress-default`) will be updated.
+
+You can also directly run the underlying script [`repository_update`](https://git.onthegosystems.com/misc/vvv-for-otgs/wikis/other-modifications#repository_update) that is available within the box.
+
 ## run
 
     ./vov run '<command>'
