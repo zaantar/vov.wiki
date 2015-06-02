@@ -52,7 +52,7 @@ I will be grateful for any ideas, feature requests, suggestions or criticism. Pl
 
 If you want to get involved more, which will be also highly appreciated, just [ping me](mailto:jan.s@icanlocalize.com).
 
-Also, *this documentation needs improvement*.
+Also, **this documentation needs improvement**.
 
 ## License, warranties, security notice - please read
 
