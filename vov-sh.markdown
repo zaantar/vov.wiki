@@ -98,6 +98,8 @@ You can specify additional options:
 
 Remove the site <site-name> (previously created by `./vov site create <site-name>`) using the vv utility.
 
+Please do not try to remove any predefined site, you might break something.
+
 ## version
 
     ./vov version
