@@ -21,6 +21,7 @@ Note that provisioning (= the initial configuration of the Vagrant box) will tak
     cd vov
     
     ./vov init
+
 5. Run the first vagrant up:
     
     `./vov up`
