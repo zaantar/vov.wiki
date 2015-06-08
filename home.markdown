@@ -42,6 +42,7 @@ Those OSes listed below have been tested. If you try different platform and it w
 
 - It should without any doubt run on any sane Ubuntu-based OS from 12.04 above
 - Windows 8 or 8.1, 32bit or 64bit (via Cygwin)
+- OS X (currently being tested by Kostas)
 
 ### Other requirements
 
