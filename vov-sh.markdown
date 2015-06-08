@@ -2,7 +2,9 @@
 
 This is a helper script that can control various custom features. Basic usage is to open a terminal, go into profile directory and run:
 
-    ./vov <action> [<action-specific-arguments>]
+```bash
+./vov <action> [<action-specific-arguments>]
+```
     
 Available actions are described below.
 
