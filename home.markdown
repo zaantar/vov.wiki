@@ -56,13 +56,15 @@ I will be grateful for any ideas, feature requests, suggestions or criticism. Pl
 
 If you want to get involved more, which will be also highly appreciated, just [ping me](mailto:jan.s@icanlocalize.com).
 
-Also, **this documentation needs improvement**.
+Also, **this documentation needs improvement**. It is under development as well and sometimes you will find here features that are not ready (or only on the dev branch). Or the opposite, lot of things is still missing here.
 
 ### Contributors
 
 People who helped in any way to make VOV a better place to live ;)
 
 > Dario
+>
+> Konstantinos
 >
 > Riccardo
 
