@@ -4,6 +4,8 @@ If you prefer to work with command line, you might appreciate a collection of [b
 
 You can find the definitions of aliases in `config/bash_aliases`, but most of them is described here.
 
+As mentioned above, those commands are available *inside* the box, to which you can connect via the [vov ssh](vov-sh#up-halt-suspend-destroy-provision-ssh) command.
+
 ## Basic linux shortcuts
 
 - `nw` - shortcut for `nano -w`; Nano is a simple terminal text editor, very useful at times. You can read about it [here](http://www.howtogeek.com/howto/42980/the-beginners-guide-to-nano-the-linux-command-line-text-editor/).
