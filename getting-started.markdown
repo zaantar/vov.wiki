@@ -25,7 +25,7 @@ Note that provisioning (= the initial configuration of the Vagrant box) will tak
     
     ./vov init
     ```
-
+    You can [read about it here](vov-sh#init).
 5. Run the first vagrant up:
     
     `./vov up`
