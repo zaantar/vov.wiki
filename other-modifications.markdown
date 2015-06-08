@@ -18,7 +18,7 @@ Script that updates all git or svn repositories in a directory, which is availab
 
     repository_update [OPTIONS] [PATH]...
 
-Based on the svnup utility from Dylon Edwards <deltaecho@archlinux.us>
+Based on the svnup utility from Dylon Edwards.
 
 This script recursively traverses given directories and looks for svn or git repositories. When a repository is found, it is updated (svn up or git pull) if the update succeeds, it's subdirs are not traversed anymore.
 
