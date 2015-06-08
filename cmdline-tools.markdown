@@ -42,3 +42,4 @@ Those commands must be run within a scope of a WordPress install. They depend al
 - `views_full` - opposite of the command above: Deactivate `embedded-views` plugin and move it back to `wp-views/embedded`, then activate the full Views plugin.
 - `types_embedded` - Enable embedded version Types in `embedded-types` plugin directory.
 - `types_full` - Return back to full Types version.
+- Few other tools are described on the page [Other modifications](other-modifications).
