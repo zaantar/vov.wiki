@@ -4,7 +4,7 @@ If you prefer to work with command line, you might appreciate a collection of [b
 
 You can find the definitions of aliases in `config/bash_aliases`, but most of them is described here.
 
-As mentioned above, those commands are available *inside* the box, to which you can connect via the [vov ssh](vov-sh#up-halt-suspend-destroy-provision-ssh) command.
+As mentioned above, **those commands are available inside the box**, to which you can connect via the [vov ssh](vov-sh#up-halt-suspend-destroy-provision-ssh) command.
 
 ## Basic linux shortcuts
 
