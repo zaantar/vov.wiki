@@ -17,17 +17,8 @@ wp341             | http://wp341.wordpress.dev       | wp341              |
 wp352             | http://wp352.wordpress.dev       | wp352              |
 
 
-
-### local.wordpress-trunk.dev
-
-### ...
-
-### wp341.wordpress.dev
-
-### wp352.wordpress.dev
-
 ## Adding and removing sites
 
-`./vov site create` and `./vov site delete`
+You can easily add and remove other sites through the [vov site](vov-sh#site) command or achieve more complex tasks through the [embedded vv tool](vov-sh#vv).
 
-vv
+Please do not try to remove any predefined site, you might break something.
