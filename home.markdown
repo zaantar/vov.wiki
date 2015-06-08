@@ -26,13 +26,15 @@ These features have been added on top of what VVV offers:
     - Two CPU core mode
     - Automatic installation of Vagrant plugins
     - You should be required to enter your GIT and SVN credentials only once.
-    - All you need to do is run an [init script](vov-sh) before you run `vagrant up` for the first time.
+    - All you need to do is run an [init script](vov-sh#init) before you run `vagrant up` for the first time.
 - **Checkout/cloning of OTGS plugins and themes from our repositories, automatically, on all sites.** You only need to provide your credentials when running the init script. Everything else is completely automated and be [easily reconfigured](other-modifications).
 - A set of [various WordPress sites](site-management) with different versions.
 - [Set of pre-installed plugins](default-plugins) from WordPress plugin repository. Easily customizable.
 - Easy [creating and deleting](site-management) of WordPress sites.
 - Plenty of [tools, scripts and pre-defined bash aliases](cmdline-tools) for those who like to work with command line
 - Few other [minor modifications](other-modifications).
+
+VOV has a "central script", called `vov` (lowercase), that allows to very easily perform the most common actions. Be sure to explore it's [wiki page](vov-sh) before you start.
 
 ## Requirements
 
