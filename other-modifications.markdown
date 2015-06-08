@@ -16,9 +16,11 @@ The OTGS certificate (http://onthegosystems.com/cacert.pem) is added during prov
 
 Script that updates all git or svn repositories in a directory, which is available inside the box.
 
+    repository_update [OPTIONS] [PATH]...
+
 Based on the svnup utility from Dylon Edwards <deltaecho@archlinux.us>
 
-This script recursively traverses given directories and looks for svn or git repositories. When a repo is found, it is updated (svn up or git pull) if the update succeeds, it's subdirs are not traversed anymore.
+This script recursively traverses given directories and looks for svn or git repositories. When a repository is found, it is updated (svn up or git pull) if the update succeeds, it's subdirs are not traversed anymore.
 
 It accepts some options and a list of paths as arguments. Anything that's not a valid option or it's argument is considered to be a path. If no paths are provided, current directory is used instead.
 
