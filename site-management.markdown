@@ -4,7 +4,19 @@ Under construction.
 
 ## Available sites
 
-### local.wordpress.dev
+When you start using VOV, you will get several pre-defined sites available right away.
+
+Site name      | URL            | Path in `/srv/www` | Description
+---------------|----------------|--------------------|-------------------
+vvv.dev        | http://vvv.dev | default            | This is a VVV crossroad with links to phpMyAdmin, PHP info and other pre-defined sites.
+
+
+
+### wordpress-default
+
+http://local.wordpress.dev
+
+
 
 ### local.wordpress-trunk.dev
 
