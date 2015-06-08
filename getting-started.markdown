@@ -13,7 +13,8 @@ Note that provisioning (= the initial configuration of the Vagrant box) will tak
 
 1. [Install VirtualBox](https://www.virtualbox.org/wiki/Downloads) (it may also be available as a package, depending on your distribution).
 2. [Install Vagrant](https://www.vagrantup.com/downloads.html).
-3. Open a terminal and clone this repository to some directory in your computer with following command:    
+3. Open a terminal and clone this repository to some directory in your computer with following command:
+    
     ```bash
     git clone git@git.onthegosystems.com:misc/vvv-for-otgs.git vov
     ```
