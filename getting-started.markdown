@@ -26,15 +26,19 @@ Note that provisioning (= the initial configuration of the Vagrant box) will tak
     ./vov init
     ```
     You can [read about it here](vov-sh#init).
-5. Run the first vagrant up:
+5. Start the virtual machine.
     
-    `./vov up`
-6. Now you should have a running Vagrant (VOV) box. 
-7. I strongly recommend to create a link to the vov script so you can run it from any path in your system
+    ```bash
+    ./vov up
+    ```
+    When you run `vov up` with a clean virtual machine, it needs to be provisioned. That might take a while, so please by patient, or better do something else in the meantime.
+6. After provisioning you should have a running VOV box. 
+7. I strongly recommend to create a link to the `vov` script so you can run it from any path in your system
 
     `./vov install-link`
 
     [Details here](https://git.onthegosystems.com/misc/vvv-for-otgs/wikis/vov-sh#install-link).
+8. [Now what?](getting-started#now-what)
 
 ## OS X
 
@@ -76,3 +80,5 @@ This worked for me on Windows 8 32bit:
 ![etc/hosts permissions 1](https://git.onthegosystems.com/uploads/misc/vvv-for-otgs/616f65b5be/2015-05-20_17_16_01-Program_Manager.png)
 
 ![etc/hosts permissions 2](https://git.onthegosystems.com/uploads/misc/vvv-for-otgs/97850db2ee/2015-05-20_17_16_43-Program_Manager.png)
+
+## Now what?
