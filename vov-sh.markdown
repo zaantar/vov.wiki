@@ -10,7 +10,9 @@ Available actions are described below.
 
 ## install-link
 
-    ./vov install-link
+```bash
+./vov install-link
+```
 
 This will create a symbolic link in `/usr/local/bin` leading to this script, so after running this you can invoke it from any path in your system (just type `vov`, not only `./vov` from vov project root).
 
@@ -38,12 +40,14 @@ Custom configuration for Vagrant is stored in a VOVfile, which is processed in t
 
 ## up, halt, suspend, destroy, provision, ssh
 
-    ./vov destroy [<vagrant-args>]
-    ./vov halt [<vagrant-args>]
-    ./vov provision [<vagrant-args>]
-    ./vov ssh [<vagrant-args>]
-    ./vov suspend [<vagrant-args>]
-    ./vov up [<vagrant-args>]
+```bash
+./vov destroy [<vagrant-args>]
+./vov halt [<vagrant-args>]
+./vov provision [<vagrant-args>]
+./vov ssh [<vagrant-args>]
+./vov suspend [<vagrant-args>]
+./vov up [<vagrant-args>]
+```
 
 These actions are just the same as `vagrant up`, `vagrant halt`, etc., but with one small pleasant difference. Normally, Vagrant updates the `hosts` file during those actions and that requires (at least on Linux) superuser privileges. When you run these actions, `vov`  will ask for your password (while running the `sudo` command) _at the very beginning_. So you don't have to remember to wait a keep checking if the password prompt is already there.
 
@@ -51,13 +55,17 @@ Additional arguments (`<vagrant-args>`) will be passed directly to Vagrant (usef
 
 ## list
 
-    ./vov list
+```bash
+./vov list
+```
 
 Print a list of all WordPress sites available (their names and URLs).
 
 ## repo
 
-    ./vov repo update [--has-root-repository] [--verbose] [<site-name>|--all]
+```bash
+./vov repo update [--has-root-repository] [--verbose] [<site-name>|--all]
+```
 
 Batch action with repositories. Currently only update is implemented.
 
@@ -72,7 +80,9 @@ There are two additional options available:
 
 ## run
 
-    ./vov run '<command>'
+```
+./vov run '<command>'
+```
 
 Execute a command inside the box. Before executing, [bash aliases](cmdline-tools) are loaded, so you can profit from them here as well.
 
@@ -86,7 +96,9 @@ Create or remove a WordPress site in VVV.
 
 ### Creating sites
 
-    ./vov site create <site-name> [<options>]
+```bash
+./vov site create <site-name> [<options>]
+```
     
 Create a site at `<site-name>.wordpress.dev` using the [vv](vv) utility. Site name must, obviously, contain only characters allowed in a domain name. A summary of actions to be performed shows and user confirmation is required before anything happens.
 
@@ -96,7 +108,9 @@ You can specify additional options:
 
 ### Removing sites
 
-    ./vov site remove <site-name>
+```bash
+./vov site remove <site-name>
+```
 
 Remove the site <site-name> (previously created by `./vov site create <site-name>`) using the vv utility.
 
@@ -104,13 +118,17 @@ Please do not try to remove any predefined site, you might break something.
 
 ## version
 
-    ./vov version
+```bash
+./vov version
+```
 
 This will print the VOV version number.
 
 ## vv
 
-    ./vov vv [<args>]
+```bash
+./vov vv [<args>]
+```
 
 Invoke the [vv](vv) tool with arbitrary arguments. 
 
@@ -118,6 +136,8 @@ Can be very useful when you have the symlink to `./vov` installed, so you can ru
 
 ## v
 
-    ./vov v <command>
+```bash
+./vov v <command>
+```
 
 Pass commands to Vagrant. Same as for the `vv` command, this can be useful if you have the symlink to this script installed.
