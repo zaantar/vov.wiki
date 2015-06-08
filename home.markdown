@@ -43,7 +43,7 @@ VOV has a "central script", called `vov` (lowercase), that allows to very easily
 Those OSes listed below have been tested. If you try different platform and it works for you, please be so kind to [report it to me](mailto:jans.s@icanlocalize.com).
 
 - It should without any doubt run on any sane Ubuntu-based OS from 12.04 above
-- Windows 8 or 8.1, 32bit or 64bit (via Cygwin)
+- Windows 8 or 8.1, 32bit or 64bit (via Cygwin; the solution with PuTTY suggested by VVV will not work well)
 - OS X (currently being tested by Kostas)
 
 ### Other requirements
