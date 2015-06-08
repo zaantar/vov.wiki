@@ -43,12 +43,13 @@ VOV has a "central script", called `vov` (lowercase), that allows to very easily
 Those OSes listed below have been tested. If you try different platform and it works for you, please be so kind to [report it to me](mailto:jans.s@icanlocalize.com).
 
 - It should without any doubt run on any sane Ubuntu-based OS from 12.04 above
-- Windows 8 or 8.1, 32bit or 64bit (via Cygwin; the solution with PuTTY suggested by VVV will not work well)
+- Windows 8 or 8.1, 32bit or 64bit (via [Cygwin](https://www.cygwin.com/); the solution with PuTTY suggested by VVV will not work well)
 - OS X (currently being tested by Kostas)
 
 ### Other requirements
 
 - [VVV's requirements](https://github.com/Varying-Vagrant-Vagrants/VVV#software-requirements)
+- [VirtualBox](https://www.virtualbox.org/) - Actually, I am not sure about this. VVV also supports VMWare, but I didn't test it. **If you try VMWare, please tell me about it.**
 - at least 1GB free RAM (above your usual usage)... or a swapfile and lot of patience.
 
 ## Development
