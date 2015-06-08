@@ -22,3 +22,11 @@ wp352             | http://wp352.wordpress.dev       | wp352              |
 You can easily add and remove other sites through the [vov site](vov-sh#site) command or achieve more complex tasks through the [embedded vv tool](vov-sh#vv).
 
 Please do not try to remove any predefined site, you might break something.
+
+## Credentials
+
+Login           | Username         | Password
+----------------|------------------|---------------
+WordPress admin | admin            | password
+MySQL user      | wp               | wp
+MySQL root      | root             | root 
