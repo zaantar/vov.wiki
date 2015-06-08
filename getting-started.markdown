@@ -18,9 +18,10 @@ Note that provisioning (= the initial configuration of the Vagrant box) will tak
     `git clone git@git.onthegosystems.com:misc/vvv-for-otgs.git vov`
 4. Then prepare the vagrant profile with VOV's initialization wizard:
     
-        cd vov
+    ```bash
+    cd vov
     
-        ./vov init
+    ./vov init```
 
 5. Run the first vagrant up:
     
