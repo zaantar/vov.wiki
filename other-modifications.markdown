@@ -34,3 +34,10 @@ Options:
 ## vov_checkout
 
 There is a tool for obtaining WordPress resources like plugins and themes from user-defined repositories. For details, see the [vov_checkout](vov_checkout) page.
+
+## phpDocumentor
+
+[phpDocumentor](http://www.phpdoc.org/) is a (commandline) tool for analyzing PHP source code and generating documention from your comments. The project page contains exhaustive documentation and demos, so I am going to list only few example commands here.
+
+```bash
+```
