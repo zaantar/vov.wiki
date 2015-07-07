@@ -1,4 +1,4 @@
-# Other modifications
+# Other features
 
 All the other little modifications and hacks that didn't fit anywhere else are mentioned on this page. Of course, this is all built on top of VVV, which is already pretty awesome by itself. So be sure to check [it's documentation](https://github.com/varying-vagrant-vagrants/vvv) too.
 
