@@ -40,4 +40,9 @@ There is a tool for obtaining WordPress resources like plugins and themes from u
 [phpDocumentor](http://www.phpdoc.org/) is a (commandline) tool for analyzing PHP source code and generating documention from your comments. The project page contains exhaustive documentation and demos, so I am going to list only few example commands here.
 
 ```bash
+# This should be run inside VOV.
+# Generate documentation for Views in docs/wp-views directory.
+cd /srv/www/wordpress-default/wp-content/plugins
+mkdir -p /vagrant/docs/wp-views
+phpdoc -d "./wp-views" -t "/vagrant/docs/wp-views"
 ```
