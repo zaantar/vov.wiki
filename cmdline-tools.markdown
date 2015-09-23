@@ -20,6 +20,7 @@ As mentioned above, **those commands are available inside the box**, to which yo
 - `ack` - the [ack-grep utility](other-modifications).
 - `svndiff` - colourized subversion diff output.
 - `svnlog` - first fifty lines of subversion log.
+- `cu` - `composer update --no-autoloader`
 
 ## WordPress stuff
 
