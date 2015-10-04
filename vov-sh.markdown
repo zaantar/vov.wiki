@@ -32,7 +32,8 @@ You need to decide few things when initializing VOV. The script will ask you abo
 2. _Activate low-memory mode for the box?_ - This will give significantly less memory to the Vagrant box (384MB instead of 1GB). Use this when you don't have overabundance of free RAM on your machine.
 3. _Install Vagrant plugins recommended by VVV?_ - Those are important for VOV to work properly. Choose no only if you already have them (that will save some time). Note for Windows users: It's quite possible that you encounter some trouble here. In that case please ping me. I will be able to update this when I gain more experience.
 4. _Should the box have two CPU cores instead of one?_ - If your machine is strong enough and has four CPU cores or more, you should definitely consider this.
-5. Then you will be prompted for SVN and GIT credentials. You can choose not to enter them by leaving the user names empty. But they are needed for the [vov_checkout](vov_checkout) tool to work. Read it's [documentation](other-modifications#vov_checkout-configuration) if you want to change those credentials later. Note that **for git, you should use your username asit is defined in your [account settings](https://git.onthegosystems.com/profile/account)**.
+5. Then you will be prompted for GIT credentials. You can choose not to enter them by leaving the user names empty. But they are needed for the [vov_checkout](vov_checkout) tool to work. Read it's [documentation](other-modifications#vov_checkout-configuration) if you want to change those credentials later. Note that **for git, you should use your username asit is defined in your [account settings](https://git.onthegosystems.com/profile/account)**.
+6. You will have the option to generate a new SSH key for GitLab. See `vov key` for details
 
 ### Note: VOVfile
 
@@ -115,6 +116,16 @@ You can specify additional options:
 Remove the site <site-name> (previously created by `./vov site create <site-name>`) using the vv utility.
 
 Please do not try to remove any predefined site, you might break something.
+
+## key
+
+```bash
+./vov key
+```
+
+Generate a SSH key for GitLab, that will be automatically included in the box when it is provisioned. The resulting public and private key files will be located in `config/ssh` as `icl_rsa` and `icl_rsa.pub`. If those files already exist, you will be asked if they should be overwritten. You need to go to your [profile settings](https://git.onthegosystems.com/profile/keys) on GitLab and put the content of the `icl_rsa.pub` file there.
+
+Having a working SSH authentication for GitLab is necessary, at least for composer dependencies in Toolset plugins.
 
 ## version
 
