@@ -117,6 +117,17 @@ Remove the site <site-name> (previously created by `./vov site create <site-name
 
 Please do not try to remove any predefined site, you might break something.
 
+## conf
+
+```bash
+./vov conf <setting-name> <setting-value>
+```
+
+Change a VOV setting. Currently just few settings related to provisioning optimalization are supported:
+
+- `skip-trunk-site-provisioning` (`0`/`1`) - If set to 1, the wordpress-trunk site will not be updated during provisioning. 
+- `skip-develop-site-provisioning` (`0`/`1`) - If set to 1, the wordpress-develop site will not be updated during provisioning.
+
 ## key
 
 ```bash
