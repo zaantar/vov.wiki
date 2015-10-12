@@ -2,7 +2,7 @@
 
 It turns out that setting up xDebug to work with PHPStorm in VOV is really easy, plus we already have a nice screencast that covers most of the things you need to do. But first things first:
 
-## Prepare VOV 
+## 1. Prepare VOV 
 
 Login to your VOV box via `vov ssh`. Once you're there, run `xdebug_on`, which is a script already provided by VVV.
 
@@ -16,7 +16,7 @@ you can get rid of them easily by running this command inside the box:
 sudo chmod a+w /tmp/xdebug-remote.log
 ```
 
-## Setup PHPStorm
+## 2. Setup PHPStorm
 
 See [this screencast](https://www.youtube.com/watch?v=EsL6mAFEsvY) for complete setup guide.
 
