@@ -16,6 +16,7 @@ Be sure to have read the rest of this page before jumping anywhere else.
 - [Other features](other-modifications)
 - [vov_checkout](vov_checkout)
 - [Debugging with PhpStorm](debugging)
+- [Troubleshooting](troubleshooting)
 
 ## So, what is VVV, Vagrant and all this stuff?
 
