@@ -74,10 +74,13 @@ This will recursively traverse all directories and look for subversion or git re
 
 You can also directly run the underlying script [repository_update](https://git.onthegosystems.com/misc/vvv-for-otgs/wikis/other-modifications#repository_update) that is available within the box.
 
-There are two additional options available:
+There are few additional options available:
 
 - `--has-root-repository`: Indicate that a single site has a repository in it's root directory. This repository will be updated but it's subdirectories will be processed as well. You don't need to use this option with default sites `wordpress-trunk` and `wordpress-develop`, it will be added automatically.
 - `--verbose`: Turn on verbose mode for the underlying `repository_update` script. Use when the update takes too long and you want to know what is going on.
+- `--git-branch <branch-name>`: In each git repository where git pull doesn't fail, an attempt to checkout given branch will happen.
+- `--no-pull`: Skip the actual git pull command.
+- `--no-composer`: Skip running composer update.
 
 ## run
 
