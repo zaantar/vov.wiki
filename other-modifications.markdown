@@ -29,6 +29,9 @@ Options:
 - `--ignore-repository <repository-path>`: Given path will be handled as a normal path (e.g. it's subdirectories will be processed)
 - `--only-subdirs`: Apply `--ignore-repository` on each of root paths.
 - `--verbose`: Turn on verbose output.
+- `--git-branch <branch-name>`: In each git repository where git pull doesn't fail, an attempt to checkout given branch will happen.
+- `--no-pull`: Skip the actual git pull command.
+- `--no-composer`: Skip running composer update.
 - `--`: Every argument after this will be considered a path.
 
 ## vov_checkout
