@@ -46,3 +46,7 @@ cd /srv/www/wordpress-default/wp-content/plugins
 mkdir -p /vagrant/docs/wp-views
 phpdoc -d "./wp-views" -t "/vagrant/docs/wp-views"
 ```
+
+## VOV WP-CLI Extensions
+
+This is a plugin installed during provisioning to all sites. As it's name suggests, it extends WP-CLI by custom `vov` comand. See [plugin wiki page](https://git.onthegosystems.com/jan/vov-wp-cli-extensions/wikis/home) for details.
