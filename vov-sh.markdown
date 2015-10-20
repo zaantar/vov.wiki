@@ -117,6 +117,14 @@ Remove the site <site-name> (previously created by `./vov site create <site-name
 
 Please do not try to remove any predefined site, you might break something.
 
+### Clearing sites
+
+```bash
+./vov site clear <site-name>
+```
+
+Reset database of the given site, reinstall WordPress and reactivate all the plugins. Very quick command that doesn't ask anything.
+
 ## conf
 
 ```bash
