@@ -14,6 +14,7 @@ As mentioned above, **those commands are available inside the box**, to which yo
 - `..` and `...` - shortcuts for moving to working directory parent and parent's parent.
 - `path` - print contents of the `PATH` variable in human-readable form.
 - `chmodr` and `chownr` - shortcuts for `chmod -R` and `chown -R` for recursively applying changes of file permissions and ownership.
+- `cu` - `composer update --no-autoloader`
 
 ## Other commands
 
