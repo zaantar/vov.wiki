@@ -18,7 +18,7 @@ In case you want to modify the configuration file `config/checkout-config.json`,
 - _type_: Repository type, allowed values are `svn`, `git` or `zip`.
 - _source_: Source of the repository, depends on the type:
     - for Subversion, it should be the whole path to the branch you want to clone, for example `https://www.onthegosystems.com/misc_svn/module_manager/trunk`
-    - for git, enter repository URL, but *without the `https://`*, like this: `git.onthegosystems.com/misc/vvv-for-otgs.git`
+    - for git, enter full repository URL. You can use SSH as well as HTTPS protocol.
     - for zip, enter path of the zip file relative to `/vagrant/config/checkout-zipfiles`
 - _credentials_: Which credentials should be used. This value should be name of a file inside `config/checkout-credentials`. That file should contain user name on the first line and password on the second line.
     - This is ignored for zip repository. 
