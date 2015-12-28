@@ -82,7 +82,7 @@ Print a list of all WordPress sites available (their names and URLs).
 ## repo
 
 ```bash
-./vov repo update [--has-root-repository] [--verbose] [<site-name>|--all]
+./vov repo update <options> [<site-name>|--all]
 ```
 
 Batch action with repositories. Currently only update is implemented.
