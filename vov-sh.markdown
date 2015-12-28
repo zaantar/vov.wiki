@@ -8,22 +8,22 @@ This is a helper script that can control various custom features. Basic usage is
     
 Available actions are described below.
 
-- [#destroy]
-- halt
+- [destroy](#up-halt-suspend-destroy-provision-ssh)
+- [halt](#up-halt-suspend-destroy-provision-ssh)
 - [init](#init)
 - [install-link](#install-link)
-- key
+- [key](#key)
 - [list](#list)
-- provision
-- repo
-- run
-- site
-- ssh
-- suspend
-- [up](#up, halt, suspend, destroy, provision, ssh)
-- version
-- v
-- vv
+- [provision](#up-halt-suspend-destroy-provision-ssh)
+- [repo](#repo)
+- [run](#run)
+- [site](#site)
+- [ssh](#up-halt-suspend-destroy-provision-ssh)
+- [suspend](#up-halt-suspend-destroy-provision-ssh)
+- [up](#up-halt-suspend-destroy-provision-ssh)
+- [version](#version)
+- [v](#v)
+- [vv](#vv)
 
 ## init
 
