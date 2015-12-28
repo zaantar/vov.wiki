@@ -8,15 +8,22 @@ This is a helper script that can control various custom features. Basic usage is
     
 Available actions are described below.
 
-## install-link
-
-```bash
-./vov install-link
-```
-
-This will create a symbolic link in `/usr/local/bin` leading to this script, so after running this you can invoke it from any path in your system (just type `vov`, not only `./vov` from vov project root).
-
-Tested on Linux and Cygwin.
+- [#destroy]
+- halt
+- init
+- install-link
+- key
+- [#list]
+- provision
+- repo
+- run
+- site
+- ssh
+- suspend
+- up
+- version
+- v
+- vv
 
 ## init
 
@@ -38,6 +45,16 @@ You need to decide few things when initializing VOV. The script will ask you abo
 ### Note: VOVfile
 
 Custom configuration for Vagrant is stored in a VOVfile, which is processed in the same way as [Customfile](https://github.com/Varying-Vagrant-Vagrants/VVV/wiki/Customising-your-Vagrant%27s-attributes-and-parameters). You should not edit it because it may get overwritten if you run the script again. Use Customfile instead, if you need to.
+
+## install-link
+
+```bash
+./vov install-link
+```
+
+This will create a symbolic link in `/usr/local/bin` leading to this script, so after running this you can invoke it from any path in your system (just type `vov`, not only `./vov` from vov project root).
+
+Tested on Linux and Cygwin.
 
 ## up, halt, suspend, destroy, provision, ssh
 
