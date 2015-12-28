@@ -10,8 +10,8 @@ Available actions are described below.
 
 - [#destroy]
 - halt
-- init
-- install-link
+- [init](#init)
+- [install-link](#install-link)
 - key
 - [list](#list)
 - provision
@@ -20,7 +20,7 @@ Available actions are described below.
 - site
 - ssh
 - suspend
-- up
+- [up](#up, halt, suspend, destroy, provision, ssh)
 - version
 - v
 - vv
