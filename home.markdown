@@ -2,7 +2,7 @@
 
 or... just *VOV!*
 
-This is a fork of VVV (Varying Vagrants Vagrant) with improvements for OTGS, especially for the purposes of Toolset development. It's a free-time project but I hope it will be beneficial to others, too. 
+This is a fork of VVV ([Varying Vagrants Vagrant](https://github.com/Varying-Vagrant-Vagrants/VVV)) with improvements for OTGS, especially for the purposes of Toolset development. It's a free-time project but I hope it will be beneficial to others, too. 
 
 **Please take time to read this documentation before you start, it will be worth it.**
 
