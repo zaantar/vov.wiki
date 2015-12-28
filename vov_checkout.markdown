@@ -10,6 +10,8 @@ Resources and possibly other settings are defined in `config/checkout-config.jso
 
 This tool is supposed to run during provisioning, so you don't need to run it manually.
 
+If the resource contains the composer.json file after checking out, `composer install` will be executed there.
+
 ## vov_checkout configuration
 
 In case you want to modify the configuration file `config/checkout-config.json`, here's how: It should be a JSON array of objects, where each object has following (string) properties:
