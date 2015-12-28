@@ -69,7 +69,7 @@ Those OSes listed below have been tested. If you try different platform and it w
 
 You can see what is happening in the [changelog](changelog).
 
-I will be grateful for any ideas, feature requests, suggestions or criticism. Please use [gitlab's issue tracker](https://git.onthegosystems.com/jan/vvv-for-otgs/issues) for those. If you are more experienced with Vagrant or specifically VVV and you're making some customizations, consider sharing details about it, so others can profit too. I am also looking for relevant sample content that can be shipped with the box, like for example [Dario's testing CRED forms](https://onthegosystems.myjetbrains.com/youtrack/issue/cred-6).
+I will be grateful for any ideas, feature requests, suggestions or criticism. Please use [YouTrack VOV project](http://onthegosystems.myjetbrains.com/youtrack/issues/vov) for those. If you are more experienced with Vagrant or specifically VVV and you're making some customizations, consider sharing details about it, so others can profit too. I am also looking for relevant sample content that can be shipped with the box, like for example [Dario's testing CRED forms](https://onthegosystems.myjetbrains.com/youtrack/issue/cred-6).
 
 If you want to get involved more, which will be also highly appreciated, just [ping me](mailto:jan.s@icanlocalize.com).
 
