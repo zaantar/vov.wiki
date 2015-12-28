@@ -13,7 +13,7 @@ Available actions are described below.
 - init
 - install-link
 - key
-- [#list]
+- [list](#list)
 - provision
 - repo
 - run
