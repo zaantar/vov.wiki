@@ -14,6 +14,7 @@ Available actions are described below.
 - [install-link](#install-link)
 - [key](#key)
 - [list](#list)
+- [morning](#morning)
 - [provision](#up-halt-suspend-destroy-provision-ssh)
 - [repo](#repo)
 - [run](#run)
@@ -35,12 +36,13 @@ All you need to do is to open a terminal, go into profile directory and run `./v
 
 You need to decide few things when initializing VOV. The script will ask you about those:
 
-1. _Do you want to use a 32bit box instead of 64bit?_ - Makes sense on old computers with 32bit architecture (or 64bit without VT-x support).
-2. _Activate low-memory mode for the box?_ - This will give significantly less memory to the Vagrant box (384MB instead of 1GB). Use this when you don't have overabundance of free RAM on your machine.
-3. _Install Vagrant plugins recommended by VVV?_ - Those are important for VOV to work properly. Choose no only if you already have them (that will save some time). Note for Windows users: It's quite possible that you encounter some trouble here. In that case please ping me. I will be able to update this when I gain more experience.
-4. _Should the box have two CPU cores instead of one?_ - If your machine is strong enough and has four CPU cores or more, you should definitely consider this.
-5. Then you will be prompted for GIT credentials. You can choose not to enter them by leaving the user names empty. But they are needed for the [vov_checkout](vov_checkout) tool to work. Read it's [documentation](other-modifications#vov_checkout-configuration) if you want to change those credentials later. Note that **for git, you should use your username asit is defined in your [account settings](https://git.onthegosystems.com/profile/account)**.
-6. You will have the option to generate a new SSH key for GitLab. See `vov key` for details
+1. _Create symlink to this vov script? (strongly recommended)_ - Runs [vov install-link](#install-link).
+2. _Do you want to use a 32bit box instead of 64bit?_ - Makes sense on old computers with 32bit architecture (or 64bit without VT-x support).
+3. _Activate low-memory mode for the box?_ - This will give significantly less memory to the Vagrant box (384MB instead of 1GB). Use this when you don't have overabundance of free RAM on your machine.
+4. _Install Vagrant plugins recommended by VVV?_ - Those are important for VOV to work properly. Choose no only if you already have them (that will save some time). Note for Windows users: It's quite possible that you encounter some trouble here. In that case please ping me. I will be able to update this when I gain more experience.
+5. _Should the box have two CPU cores instead of one?_ - If your machine is strong enough and has four CPU cores or more, you should definitely consider this.
+6. Then you will be prompted for GIT credentials. You can choose not to enter them by leaving the user names empty. But they are needed for the [vov_checkout](vov_checkout) tool to work. Read it's [documentation](other-modifications#vov_checkout-configuration) if you want to change those credentials later. Note that **for git, you should use your username asit is defined in your [account settings](https://git.onthegosystems.com/profile/account)**.
+7. You will have the option to generate a new SSH key for GitLab. See `vov key` for details
 
 ### Note: VOVfile
 
@@ -78,6 +80,14 @@ Additional arguments (`<vagrant-args>`) will be passed directly to Vagrant (usef
 ```
 
 Print a list of all WordPress sites available (their names and URLs).
+
+## morning
+
+```bash
+vov morning
+```
+
+Start VOV, update repositories in the default site and start a SSH session.
 
 ## repo
 
@@ -144,6 +154,16 @@ Please do not try to remove any predefined site, you might break something.
 ```
 
 Reset database of the given site, reinstall WordPress and reactivate all the plugins. Very quick command that doesn't ask anything.
+
+### Prepare a site for duplicator package
+
+```bash
+vov site duplicate <site-name> <mode> --installer <path-to-installer> --package <path-to-package>
+```
+
+Create new a blank site `<site-name>` and upload the duplicator package and installer.php specified by arguments to the root web directory. The site must not already exist.
+
+`<mode>` can be either `dir`, in which case paths to files are expected, or `url` with URLs to the files.
 
 ## conf
 
