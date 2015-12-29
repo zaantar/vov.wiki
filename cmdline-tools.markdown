@@ -14,14 +14,14 @@ As mentioned above, **those commands are available inside the box**, to which yo
 - `..` and `...` - shortcuts for moving to working directory parent and parent's parent.
 - `path` - print contents of the `PATH` variable in human-readable form.
 - `chmodr` and `chownr` - shortcuts for `chmod -R` and `chown -R` for recursively applying changes of file permissions and ownership.
-- `cu` - shortcut for `composer update --no-autoloader`
 
 ## Other commands
 
-- `ack` - the [ack-grep utility](other-modifications).
+- `ack` - the [ack-grep tool](other-modifications).
 - `svndiff` - colourized subversion diff output.
 - `svnlog` - first fifty lines of subversion log.
-- `cu` - `composer update --no-autoloader`
+- `cu` - shortcut for `composer update --no-autoloader`
+- `mr` - the [myrepos tool](other-modifications).
 
 ## WordPress stuff
 
