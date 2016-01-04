@@ -8,6 +8,7 @@ This is a helper script that can control various custom features. Basic usage is
     
 Available actions are described below.
 
+- [conf](#conf)
 - [destroy](#up-halt-suspend-destroy-provision-ssh)
 - [halt](#up-halt-suspend-destroy-provision-ssh)
 - [init](#init)
