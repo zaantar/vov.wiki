@@ -1,6 +1,6 @@
 # Varying OTGS Vagrants
 
-or... just *VOV!*
+a.k.a. _VOV_
 
 This is a fork of VVV ([Varying Vagrants Vagrant](https://github.com/Varying-Vagrant-Vagrants/VVV)) with improvements for OTGS, especially for the purposes of Toolset development. It's a free-time project but I hope it will be beneficial to others, too. 
 
