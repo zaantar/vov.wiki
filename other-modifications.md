@@ -73,3 +73,9 @@ sudo apt-get install php5```
 
 I got it from this page:
 https://www.dev-metal.com/install-setup-php-5-6-ubuntu-14-04-lts/
+
+The problem is that xdebug stops working.
+You can get it back with:
+
+```sudo apt-get install php5-xdebug```
+
