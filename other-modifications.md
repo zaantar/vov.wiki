@@ -61,3 +61,12 @@ Read about the [Git Flow branching model](http://nvie.com/posts/a-successful-git
 ## myrepos
 
 You have a lot of version control repositories. Sometimes you want to update them all at once. Or push out all your local changes. You use special command lines in some repositories to implement specific workflows. Myrepos provides a `mr` command, which is a tool to manage all your version control repositories. [Read more...](https://myrepos.branchable.com/)
+
+## PHP 5.6
+
+VOV and VVV both come with PHP 5.5.9 installed. If you need to upgrade to PHP 5.6 there is a simple series of commands you can issue to do that easily:
+
+```vov ssh
+sudo add-apt-repository ppa:ondrej/php5-5.6
+sudo apt-get update
+sudo apt-get install php5```
