@@ -70,3 +70,4 @@ VOV and VVV both come with PHP 5.5.9 installed. If you need to upgrade to PHP 5.
 sudo add-apt-repository ppa:ondrej/php5-5.6
 sudo apt-get update
 sudo apt-get install php5```
+
