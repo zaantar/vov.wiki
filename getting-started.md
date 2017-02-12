@@ -16,7 +16,7 @@ Note that provisioning (= the initial configuration of the Vagrant box) will tak
 3. Open a terminal and clone this repository to some directory in your computer with following command:
     
     ```bash
-    git clone git@git.onthegosystems.com:misc/vvv-for-otgs.git vov
+    git clone https://github.com/zaantar/vov.git vov
     ```
 4. Then prepare the vagrant profile with VOV's initialization wizard:
     
@@ -38,7 +38,7 @@ Note that provisioning (= the initial configuration of the Vagrant box) will tak
     ```bash
     ./vov install-link
     ```
-    [Details here](https://git.onthegosystems.com/misc/vvv-for-otgs/wikis/vov-sh#install-link).
+    [Details here](vov-sh#install-link).
 8. [Now what?](getting-started#now-what)
 
 ## OS X
@@ -61,7 +61,7 @@ This worked for me on Windows 8 32bit:
 6. Clone VOV from this repository - open the Cygwin terminal and run this command:
 
     ```bash
-    git clone git@git.onthegosystems.com:misc/vvv-for-otgs.git vov
+    git clone https://github.com/zaantar/vov.git vov
     ```
 7. Then prepare the vagrant profile with VOV's initialization wizard:
     
@@ -81,7 +81,7 @@ This worked for me on Windows 8 32bit:
     ```bash
     ./vov install-link
     ```
-    [Details here](https://git.onthegosystems.com/misc/vvv-for-otgs/wikis/vov-sh#install-link).
+    [Details here](vov-sh#install-link).
 11. [Now what?](getting-started#now-what)
 
 ### Hints for setting up file permissions for C:/Windows/System32/drivers/etc/hosts
