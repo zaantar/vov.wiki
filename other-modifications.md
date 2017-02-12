@@ -10,7 +10,7 @@ In my experience, running ack inside Vagrant box is much slower than doing it on
 
 ## OTGS certificate
 
-The OTGS certificate (http://onthegosystems.com/cacert.pem) is added during provisioning, so that git doesn't complain when connecting to GitLab repositories.
+The [OTGS certificate](http://onthegosystems.com/cacert.pem) is added during provisioning, so that git doesn't complain when connecting to GitLab repositories.
 
 ## repository_update
 
@@ -52,11 +52,11 @@ phpdoc -d "./wp-views" -t "/vagrant/docs/wp-views"
 
 ## VOV WP-CLI Extensions
 
-This is a plugin installed during provisioning to all sites. As it's name suggests, it extends WP-CLI by custom `vov` comand. See [plugin wiki page](https://git.onthegosystems.com/jan/vov-wp-cli-extensions/wikis/home) for details.
+This is a plugin installed during provisioning to all sites. As it's name suggests, it extends WP-CLI by custom `vov` comand. 
 
 ## git-flow
 
-Read about the [Git Flow branching model](http://nvie.com/posts/a-successful-git-branching-model/) that is used as [Toolset development workflow](https://www.evernote.com/shard/s286/sh/954894fe-1d4d-4950-b3d0-a1f6bcc25498/36aaae17ee0a505c).
+Git extension for the [Git Flow branching model](http://nvie.com/posts/a-successful-git-branching-model/).
 
 ## myrepos
 
