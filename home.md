@@ -1,10 +1,8 @@
-# Varying OTGS Vagrants
+# Varying OTGS Vagrants or VOV
 
-a.k.a. _VOV_
+This is a fork of VVV ([Varying Vagrants Vagrant](https://github.com/Varying-Vagrant-Vagrants/VVV)) with improvements for easier plugin development (originally for Toolset development). It's a free-time project.
 
-This is a fork of VVV ([Varying Vagrants Vagrant](https://github.com/Varying-Vagrant-Vagrants/VVV)) with improvements for OTGS, especially for the purposes of Toolset development. It's a free-time project but I hope it will be beneficial to others, too. 
-
-**Please take time to read this documentation before you start, it will be worth it.**
+**Please take time to read this documentation before you start.**
 
 ## Quick links
 
@@ -29,7 +27,7 @@ VOV is built on top of VVV, adding more nice features, tools and improvements.
 
 ## Features
 
-Please keep in mind that this project is very much under development. You can take a look at [list of ideas](ideas) or [issue tracker](https://git.onthegosystems.com/jan/vvv-for-otgs/issues) to see what you can expect. Also, only some selected platforms are supported (I'm working on that).
+Please keep in mind that this project is very much under development. Only some selected platforms are supported (see below).
 
 These features have been added on top of what VVV offers:
 
@@ -53,11 +51,11 @@ VOV has a "central script", called `vov` (lowercase), that allows to very easily
 
 ### Operating system
 
-Those OSes listed below have been tested. If you try different platform and it works for you, please be so kind to [report it to me](mailto:jans.s@icanlocalize.com).
+Those OSes listed below have been tested. If you try different platform and it works for you, please be so kind to report it.
 
 - It should without any doubt run on any sane Ubuntu-based OS from 12.04 above
 - Windows 8 or 8.1, 32bit or 64bit (via [Cygwin](https://www.cygwin.com/); the solution with PuTTY suggested by VVV will not work well)
-- OS X (currently being tested by Kostas)
+- OS X
 
 ### Other requirements
 
@@ -69,23 +67,13 @@ Those OSes listed below have been tested. If you try different platform and it w
 
 You can see what is happening in the [changelog](changelog).
 
-I will be grateful for any ideas, feature requests, suggestions or criticism. Please use [YouTrack VOV project](http://onthegosystems.myjetbrains.com/youtrack/issues/vov) for those. If you are more experienced with Vagrant or specifically VVV and you're making some customizations, consider sharing details about it, so others can profit too. I am also looking for relevant sample content that can be shipped with the box, like for example [Dario's testing CRED forms](https://onthegosystems.myjetbrains.com/youtrack/issue/cred-6).
+I will be grateful for any ideas, feature requests, suggestions or criticism. Please use the [issue tracker](https://github.com/zaantar/vov/issues) for those. If you are more experienced with Vagrant or specifically VVV and you're making some relevant customizations, I'll be happy to include them here.
 
-If you want to get involved more, which will be also highly appreciated, just [ping me](mailto:jan.s@icanlocalize.com).
+Also, **this documentation needs improvement**. It is under development as well and sometimes you will find here features that are not ready yet. On the other hand, some things already implemented are not documented yet.
 
-Also, **this documentation needs improvement**. It is under development as well and sometimes you will find here features that are not ready (or only on the dev branch). Or the opposite, lot of things is still missing here.
+## Contributors
 
-### Contributors
-
-People who helped in any way to make VOV a better place to live ;)
-
-> Dario
->
-> Konstantinos
->
-> Riccardo
-
-Big thanks to you all!
+Dario, Konstantinos, Riccardo
 
 ## License, warranties, security notice - please read
 
