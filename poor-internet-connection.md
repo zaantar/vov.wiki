@@ -1,6 +1,6 @@
 # Working with VOV on poor internet connection
 
-Please [ping me](mailto:jan.s@icanlocalize.com) if you need to use information on this page.
+Please contact me if you need to use information on this page.
 
 ## Obtain Vagrant box manually
 
